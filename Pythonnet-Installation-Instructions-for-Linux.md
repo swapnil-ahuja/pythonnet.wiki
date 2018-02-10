@@ -10,7 +10,7 @@
   * ```pip install wheel```
 
 * For installing Pythonnet
-  * ```git clone https://github.com/pythonnet/pythonnet``` (Assuming git installed)
+  * ```git clone https://github.com/pythonnet/pythonnet``` (Assuming git is installed)
   * ```cd pythonnet```
   * ```sudo python setup.py bdist_wheel```
   * ```sudo pip install --no-index --find-links=./dist/ pythonnetv```
