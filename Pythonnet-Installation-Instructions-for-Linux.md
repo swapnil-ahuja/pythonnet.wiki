@@ -1,4 +1,4 @@
-# Pythonnet Installation Instructions for Linux
+
 ### Do not use pip to install pythonnet for some reason it doesn't work.
 * First install the follwoing dependencies 
   * Mono: http://www.mono-project.com/download/
