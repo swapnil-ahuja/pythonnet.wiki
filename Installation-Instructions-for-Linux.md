@@ -13,7 +13,7 @@
   * ```git clone https://github.com/pythonnet/pythonnet``` (Assuming git is installed)
   * ```cd pythonnet```
   * ```sudo python setup.py bdist_wheel```
-  * ```sudo pip install --no-index --find-links=./dist/ pythonnetv```
+  * ```sudo pip install --no-index --find-links=./dist/ pythonnet```
 
 ### Done.
 
